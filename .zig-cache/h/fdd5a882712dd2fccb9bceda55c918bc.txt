@@ -1,3 +1,0 @@
-0
-501878 6431039 1796751832626225183 e449c299d20ffde2e385face3ecb9bf3 1 zig-pkg/pumpkin_api_zig-0.2.0-hfX28wXaGQDWdNzr7UMVF6msF9rcBUgW10XckHh6EW74/src/bindings/plugin.wit
-70064 6443256 1796753480168464177 5f4cedfc03ea221c23d942414075ad60 1 .zig-cache/o/9c8bed4fd00b4f9a421f8bbae3d1db8b/test-plugin.wasm
