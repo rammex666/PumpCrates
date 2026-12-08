@@ -1,6 +1,7 @@
 const std = @import("std");
 const pumpkin = @import("pumpkin");
 const join = @import("events/event_on_join.zig");
+const broadcast = @import("commands/command_broadcast.zig");
 
 pub const std_options: std.Options = .{ .logFn = pumpkin.logFn };
 
@@ -14,6 +15,10 @@ const MyPlugin = struct {
 
     pub const events = .{
         .player_join_event = join.onJoin,
+    };
+
+    pub const commands: []const pumpkin.cmd.Spec = &.{
+        broadcast.spec,
     };
 
     pub fn onLoad(_: pumpkin.Context) !void {

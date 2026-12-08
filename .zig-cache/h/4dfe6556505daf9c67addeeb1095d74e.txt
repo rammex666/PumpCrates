@@ -1,0 +1,3 @@
+0
+501878 6431039 1796751832626225183 e449c299d20ffde2e385face3ecb9bf3 1 zig-pkg/pumpkin_api_zig-0.2.0-hfX28wXaGQDWdNzr7UMVF6msF9rcBUgW10XckHh6EW74/src/bindings/plugin.wit
+82577 6444974 1796754614254711336 136a66d74ef6b7cef0737b454daf529c 1 .zig-cache/o/81874b188b9acf873ab532587f0bbb3c/test-plugin.wasm
