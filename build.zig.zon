@@ -36,6 +36,10 @@
             .url = "git+https://github.com/Pumpkin-MC/pumpkin-api-zig?ref=v0.2.0#7ed77311f71f6c180c7b5f7254bb76c082af896c",
             .hash = "pumpkin_api_zig-0.2.0-hfX28wXaGQDWdNzr7UMVF6msF9rcBUgW10XckHh6EW74",
         },
+        .zigcord = .{
+            .url = "git+https://codeberg.org/lipfang/zigcord?ref=v0.16.0#7569ec32e5f7e818e886673f54d21ecc80710b16",
+            .hash = "zigcord-0.16.0-rrOs1qpuCQALzliI-1_YlIn6W_y1ZtOCGrKRxrpEX63D",
+        },
     },
     .paths = .{
         "build.zig",
