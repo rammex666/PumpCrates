@@ -7,7 +7,7 @@ const crates_data = @import("crate_data.zig");
 pub const std_options: std.Options = .{ .logFn = pumpkin.logFn };
 
 const MyPlugin = struct {
-    pub const metadata: pumpkin.Metadata = .{ .name = "test-plugin", .version = "0.1.0", .authors = &.{".rammex"}, .description = "Le premier pl", .permission = &.{ "fs.read.data", "fs.write.data" } };
+    pub const metadata: pumpkin.Metadata = .{ .name = "pumpcrate", .version = "0.1.0", .authors = &.{".rammex"}, .description = "Le premier pl", .permission = &.{ "fs.read.data", "fs.write.data" } };
 
     pub const events = .{
         .player_join_event = join.onJoin,
