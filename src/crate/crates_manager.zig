@@ -1,14 +1,13 @@
 const std = @import("std");
 const Crate = @import("Crate.zig");
-const CrateData = @import("../data/crate_data.zig");
 const pumpkin = @import("pumpkin");
-var crates_file = @import("../main.zig").MyPlugin.crates_file;
+const crates_file = &@import("../main.zig").MyPlugin.crates_file;
 
-pub fn addCrate(new: CrateData) !void {
+pub fn addCrate(new: Crate) !void {
     const heap = pumpkin.abi.heap;
     const anciennes = crates_file.value.crates;
 
-    const list = try heap.alloc(CrateData, anciennes.len + 1);
+    const list = try heap.alloc(Crate, anciennes.len + 1);
     @memcpy(list[0..anciennes.len], anciennes);
     list[anciennes.len] = new;
 
@@ -22,9 +21,9 @@ pub fn listCrates() void {
     }
 }
 
-pub fn findCrateByCord(x: i32, y: i32, z: i32) ?CrateData {
+pub fn findCrateByCord(x: i32, y: i32, z: i32) ?Crate {
     for (crates_file.value.crates) |crate| {
-        if (std.mem.eql(i32, crate.x, x) and std.mem.eql(i32, crate.y, y) and std.mem.eql(i32, crate.z, z)) return crate;
+        if (crate.x == x and crate.y == y and crate.z == z) return crate;
     }
     return null;
 }
