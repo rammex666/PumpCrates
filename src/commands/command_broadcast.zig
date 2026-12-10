@@ -8,7 +8,7 @@ pub const spec: cmd.Spec = .{
     .names = &.{ "broadcast", "bc" },
     .description = "Envoie un message à tout le serveur.",
     // doit commencer par "<nom du plugin>:"
-    .permission = "test-plugin:command.broadcast",
+    .permission = "pumpcrate:command.broadcast",
     .then = &.{
         // .greedy = prend tout le reste de la ligne, espaces compris
         .argument("message", .{ .string = .greedy }, .{ .run = cmd.typed(run) }),

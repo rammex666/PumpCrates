@@ -11,9 +11,10 @@ c_type: CrateType = .csgo,
 items: []const Item,
 x: i32,
 y: i32,
+z: i32,
 
-pub fn init(id: []const u8, name: []const u8, items: []const Item, x: i32, y: i32) Crate {
-    return .{ .id = id, .name = name, .items = items, .x = x, .y = y };
+pub fn init(id: []const u8, name: []const u8, items: []const Item, x: i32, y: i32, z: i32) Crate {
+    return .{ .id = id, .name = name, .items = items, .x = x, .y = y, .z = z };
 }
 
 pub fn get_random_item(items: []const Item) Item {
